@@ -1,4 +1,4 @@
-<h1 align="center"><img src="/src/keepass2android-app/Resources/mipmap-xxxhdpi/ic_launcher_online.png" align="center" width="100" alt="Keepass2Android Logo">Keepass2Android</h1>
+<h1 align="center">Keepass2Android</h1>
 
 
 # What is Keepass2Android?
