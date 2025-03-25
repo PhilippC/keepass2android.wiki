@@ -58,9 +58,6 @@ Assume you want to create an account on a website. If you do not have a database
 * Use the notifications to enter your new credentials. See "Getting passwords into the password fields" for more details.
 * If the user name you entered is not available or valid, choose a different one but copy it to clipboard. After creating the account, don't forget to update the new entry.
 
-# Keepass2Android vs Keepass2Android Offline vs Keepassdroid
-What's the difference between these apps? There is a short comparison on [Comparison of Keepass apps for Android](Comparison-of-Keepass-apps-for-Android.md) to help you pick the best for you!
-
 # Advanced topics
 ## YubiKey NEO support for One-Time-Passwords
 Please see the [How to use Keepass2Android with YubiKey NEO](How-to-use-Keepass2Android-with-YubiKey-NEO.md) page.
@@ -98,8 +95,8 @@ It's time for action! As soon as possible, select Settings - Database - Export a
   * If you are securing your password database with a keyfile, also transfer this key file to the new device.
   * If you are opening your database with a fingerprint, make sure you also know the master password because fingerprint will not be available immediately on the new device.
 
-## Why is Keepass2Android's apk so big?
-Please see [Keepass2Android Apk](Keepass2Android-Apk.md) for more information.
+## Keepass2Android vs Keepass2Android Offline vs Keepassdroid
+What's the difference between these apps? There is a short comparison on [Comparison of Keepass apps for Android](Comparison-of-Keepass-apps-for-Android.md) to help you pick the best for you!
 
 ## I get a message "File is trashed" when reading or writing a file on Google Drive
 This happens because ocaml-fuse (I guess you are on Linux  and use that) moves files to trash and then creates a new one instead of correctly updating the file on Google Drive (each file has a unique ID which Keepass2Android uses). Fortunately, this was fixed: https://github.com/astrada/google-drive-ocamlfuse/issues/494. After activating this option, please select "Change database" in KP2A, tap ,"Open file" and browse to the file on Google Drive again. After that, the message should no longer pop up.
@@ -117,9 +114,3 @@ Please follow  these steps:
   * uninstall & reinstall
 
 One of these has helped all users so far, but unfortunately it's not totally clear to me why different steps are required (or nothing for most users).
-
-# For developers
-If you are interested in adding new features, you have two options:
-Either your features can be implemented as a plug-in. Please see [How to create a plug-in?](How-to-create-a-plug-in_.md) for more information. Or you add the features directly in the source code of the projects and create a pull request.
-
-If you want to build Keepass2Android, check the [build guide](Build.readme.md).
