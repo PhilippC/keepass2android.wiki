@@ -122,7 +122,7 @@ If the cached file is different from the base version, the app checks if the rem
 
 ### Transfering a change from a PC through the cloud to mobile
 
-![data flow diagram for transfering a change from the PC to the mobile](transfer-change-pc-cloud-mobile.svg)
+![data flow diagram for transfering a change from the PC to the mobile](filesync/transfer-change-pc-cloud-mobile.svg)
 
 ### Resolving a conflict in Keepass2Android with a file on the PC
 
