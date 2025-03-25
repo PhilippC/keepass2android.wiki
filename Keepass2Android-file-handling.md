@@ -117,3 +117,20 @@ The caching mechanism does not change the safe file handling and conflict resolu
 If the cached file is the same as the base version of the file, the app tries to load the file from the remote location. If this fails, the cached content is returned and the user is notified about this.
 
 If the cached file is different from the base version, the app checks if the remote file is the same as the base version. If it is, the remote file is updated to be the same as the cached file (the user made a change which is now uploaded). If the remote file has been changed as well, there is a conflict. The app resolved conflicts only when saving, thus it returns the local data and notifies the user that they should save the file to resolve the conflict.
+
+## Possible data flows
+
+### Transfering a change from a PC through the cloud to mobile
+
+![data flow diagram for transfering a change from the PC to the mobile](transfer-change-pc-cloud-mobile.svg)
+
+### Resolving a conflict in Keepass2Android with a file on the PC
+
+![data flow diagram with conflict resolution and a file on the pc](filesync/resolve-conflict.svg)
+
+### Resolving a conflict in Keepass2Android without a file stored on the PC
+
+![data flow diagram with conflict resolution](filesync/resolve-conflict-without-pc-file.svg)
+
+### Unresolvable conflict when using Storage Access Framework (`content://`)
+![data flow diagram where a conflict cannot be resolved due to Storage Access Framework](filesync/conflict-with-SAF.svg)
