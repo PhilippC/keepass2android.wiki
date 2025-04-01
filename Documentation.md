@@ -70,6 +70,10 @@ Please see [Generating TOTPs with Keepass2Android](Generating-TOTPs.md)
 
 # FAQ
 
+## How to set up synchronization between Keepass2Android on the phone and other devices with KeePass?
+
+There are many ways to achieve this and some things to consider. Please see https://github.com/PhilippC/keepass2android/wiki/Keepass2Android-file-handling for potential solutions.
+
 ## Should I use the KP2A keyboard for entering passwords?
 The KP2A keyboard is meant to quickly "paste" or "type" values from your database to any text fields by using the KP2A icon. The QUERTY keyboard is just for convenience (if you just have the KP2A keyboard activated and need to enter a few letters). However, every other (trustworthy) keyboard is ok as well to enter sensitive information: Keyboard's aren't unsafe in Android. Only the clipboard is. Thus, the KP2A keyboard allows to get information out of the database without using the clipboard.
 **You can use any keyboard when you enter the main database password**
