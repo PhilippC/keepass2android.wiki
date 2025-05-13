@@ -60,13 +60,13 @@ Assume you want to create an account on a website. If you do not have a database
 
 # Advanced topics
 ## YubiKey NEO support for One-Time-Passwords
-Please see the [How to use Keepass2Android with YubiKey NEO](How-to-use-Keepass2Android-with-YubiKey-NEO.md) page.
+Please see the [How to use Keepass2Android with YubiKey NEO](How-to-use-Keepass2Android-with-YubiKey-NEO) page.
 
 ## Advanced usage of the Keepass2Android keyboard
-Please see the [Advanced usage of the Keepass2Android keyboard](Advanced-usage-of-the-Keepass2Android-keyboard.md) page.
+Please see the [Advanced usage of the Keepass2Android keyboard](Advanced-usage-of-the-Keepass2Android-keyboard) page.
 
 ## Using Keepass2Android like an authenticator app to generate Time-based One-Time-Passwords (TOTPs)
-Please see [Generating TOTPs with Keepass2Android](Generating-TOTPs.md)
+Please see [Generating TOTPs with Keepass2Android](Generating-TOTPs)
 
 # FAQ
 
