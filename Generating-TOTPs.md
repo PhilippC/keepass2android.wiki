@@ -18,7 +18,6 @@ Most common apps:
 In KeePass (by Dominik Reichl) there is are several ways to enable this Authenticator app ability: 
 
 - built-in TOTP support: https://keepass.info/help/base/placeholders.html#otp
-- [KeePassOTP plugin](https://keepass.info/plugins.html#kpotp)
 - [KeeOtp plugin](https://keepass.info/plugins.html#keeotp)
 - [KeeTrayTOTP plugin](https://keepass.info/plugins.html#keetraytotp) (note the name "_TrayTOTP_" on this one for later)
 
