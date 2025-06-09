@@ -99,8 +99,8 @@ It's time for action! As soon as possible, select Settings - Database - Change m
   * If you are securing your password database with a keyfile, also transfer this key file to the new device.
   * If you are opening your database with a fingerprint, make sure you also know the master password because fingerprint will not be available immediately on the new device.
 
-## Keepass2Android vs Keepass2Android Offline vs Keepassdroid
-What's the difference between these apps? There is a short comparison on [Comparison of Keepass apps for Android](Comparison-of-Keepass-apps-for-Android.md) to help you pick the best for you!
+## Keepass2Android vs Keepass2Android Offline
+What's the difference between these apps? There is a short comparison on [Comparison of Keepass apps for Android](Comparison-of-Keepass-apps-for-Android) to help you pick the best for you!
 
 ## I get a message "File is trashed" when reading or writing a file on Google Drive
 This happens because ocaml-fuse (I guess you are on Linux  and use that) moves files to trash and then creates a new one instead of correctly updating the file on Google Drive (each file has a unique ID which Keepass2Android uses). Fortunately, this was fixed: https://github.com/astrada/google-drive-ocamlfuse/issues/494. After activating this option, please select "Change database" in KP2A, tap ,"Open file" and browse to the file on Google Drive again. After that, the message should no longer pop up.
