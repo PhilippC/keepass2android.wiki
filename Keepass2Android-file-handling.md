@@ -50,7 +50,7 @@ Cons:
 
 Before choosing an option for yourself, please understand the differences between the different file access methods:
  - Local files: In recent Android versions, only files in the app directory can be treated as local files. Local file access works well, but has some cons as described above.
- - File through ACTION_GET_CONTENT
+ - File through ACTION_GET_CONTENT: This is only supported on old Android versions. Shows as "Open with external app".
  - Files through Storage Access Framework ("Android file browser"): Storage Access Framework is a powerful interface which allows any app on Android to access files which are provided by the Android OS or so-called Content Providers. Cloud apps like OneDrive can serve as Content Providers, helping apps to access the cloud. This is a great concept. Unfortunately, the implementation is often not that great:
    * Not all Cloud apps (e.g. Dropbox) can be used as Storage Access Frame Content Provider. 
    * Many Content Providers store cache copies of the files in a local cache, but are not able to resolve conflicts. This might then result in "database (conflicted).kdbx" copies or things like this.
@@ -82,9 +82,8 @@ Writing a file to disk or over network is often not atomic transaction, but ther
 To avoid this, Keepass2Android tries to use File transactions when possible, i.e. the save operation should either succeed or not touch the file. How this can be achieved depends largely on the type of file storage in use. 
 
 * Storage Access Framework: File transactions are not (cannot be) implemented in Keepass2Android. The content provider needs to take care of safely updating data.
-* Local files, FTP, FTPS, : File is written/uploaded to a temporary file first. When upload is complete, the temporary file is renamed to the actual name.
+* Local files, FTP, FTPS, WebDav: File is written/uploaded to a temporary file first. When upload is complete, the temporary file is renamed to the actual name.
 * Mega: File is written/uploaded to a temporary file first. When upload is complete, the previous file is deleted, then the temporary file is renamed to the actual name. This is not strictly "atomic". If renaming fails, your database is no longer where it should be. You can restore all data by renaming the temporary file manually (should happen very rarely, of course).
-* WebDav: transactional write not implemented yet
 * OneDrive, Google Drive, Dropbox, pCloud: transaction write not explcitly implemented. this is handled by the SDK/Cloud API.
 
 
