@@ -7,6 +7,8 @@ Germany
 
 is the author of Keepass2Android and Keepass2Android Offline.
 
+Contact crocoapps@gmail.com for questions about data security.
+
 # What data is collected?
 
 The contents of your password database is yours and is never collected by us. Keepass2Android stores this data on a location chosen by the user and encrypted in the Keepass database format. The app author does not have any access, neither to the files nor the contents. Depending on the user's choice of the storage location, the files may be stored on third-party servers like Dropbox or Google Drive. 
